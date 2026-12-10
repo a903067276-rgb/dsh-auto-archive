@@ -1,0 +1,6 @@
+{
+  "settings.title": "Auto archive",
+  "preset.conservative": "Conservative",
+  "preset.standard": "Standard",
+  "preset.aggressive": "Aggressive"
+}

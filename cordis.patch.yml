@@ -1,0 +1,7 @@
+# dsh-auto-archive bundle patch：向当前 profile 挂载「会话自动归档」。
+# 安装：dsh plugin --profile <名> add "github:a903067276-rgb/dsh-auto-archive#main"
+# 只归档、不删除：命中规则的会话写入 DSH 的归档集合，随时可在侧栏
+# 「全部对话（显示已归档）」恢复。正在跑工作的会话由官方活动守卫拒绝，不会强停。
+- insert:
+    - id: auto-archive
+      name: 'dsh-auto-archive'

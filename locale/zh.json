@@ -1,0 +1,6 @@
+{
+  "settings.title": "自动归档",
+  "preset.conservative": "保守",
+  "preset.standard": "标准",
+  "preset.aggressive": "激进"
+}
